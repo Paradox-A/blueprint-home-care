@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Who to Call If Something Doesn't Feel Right About Home Care | Blueprint Home Care</title>
+  <meta name="description" content="Four different New Jersey offices handle home care concerns depending on what's wrong and where care happens. Here's which one to call, and why the Long-Term Care Ombudsman usually isn't it." />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --navy:  #1B3550; --sage:  #7A9E8A; --cream: #F8F4EE; --tan:   #C4A678;
+      --dark:  #2C2C2C; --mid:   #5A5A5A; --white: #FFFFFF;
+    }
+    body { font-family: 'Montserrat', sans-serif; color: var(--dark); background: var(--cream); font-weight: 300; line-height: 1.75; }
+
+    nav { position: sticky; top: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 1.2rem 4rem; background: rgba(27, 53, 80, 0.97); backdrop-filter: blur(8px); }
+    nav a.nav-logo { display: flex; align-items: center; text-decoration: none; }
+    nav a.nav-logo img { height: 70px; width: auto; }
+    .nav-back { color: rgba(255,255,255,0.8); text-decoration: none; font-size: 0.72rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; }
+    .nav-back:hover { color: var(--tan); }
+
+    main { max-width: 780px; margin: 0 auto; padding: 3.5rem 2rem 5rem; }
+    .toolbar { display: flex; justify-content: flex-end; margin-bottom: 1.5rem; }
+    .print-btn { font-family: 'Montserrat', sans-serif; font-size: 0.72rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; background: var(--tan); color: var(--white); border: none; border-radius: 2px; padding: 0.8rem 1.6rem; cursor: pointer; }
+    .print-btn:hover { background: #b8966a; }
+
+    .guide-sheet { background: var(--white); border-radius: 2px; box-shadow: 0 12px 32px rgba(27,53,80,0.1); overflow: hidden; }
+    .guide-header { background: var(--navy); color: var(--white); padding: 3.2rem 3rem 2.8rem; text-align: center; }
+    .guide-eyebrow { font-size: 0.65rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--tan); font-weight: 500; margin-bottom: 1rem; }
+    .guide-header h1 { font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(1.8rem, 4vw, 2.5rem); line-height: 1.2; margin-bottom: 1rem; }
+    .guide-header p { color: rgba(255,255,255,0.65); font-size: 0.92rem; max-width: 48ch; margin: 0 auto; font-style: italic; line-height: 1.7; }
+
+    .content { padding: 2.6rem 3rem 1rem; }
+    .lede { font-size: 0.92rem; color: var(--mid); margin-bottom: 2.2rem; padding: 1.2rem 1.4rem; background: var(--cream); border-left: 3px solid var(--sage); }
+
+    section.chapter { margin-bottom: 2.4rem; }
+    section.chapter h2 { font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; font-weight: 500; color: var(--navy); margin-bottom: 1rem; padding-bottom: 0.5rem; border-bottom: 2px solid var(--tan); }
+    section.chapter h3 { font-size: 0.85rem; font-weight: 600; color: var(--sage); letter-spacing: 0.02em; margin: 1rem 0 0.4rem; }
+    section.chapter p { font-size: 0.9rem; color: var(--dark); margin-bottom: 0.8rem; }
+    section.chapter ul { margin: 0 0 0.9rem 1.3rem; }
+    section.chapter li { font-size: 0.88rem; color: var(--dark); margin-bottom: 0.5rem; }
+
+    .quote-box {
+      background: var(--cream); border-left: 3px solid var(--tan); padding: 1.2rem 1.4rem; margin: 1rem 0;
+      font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.05rem; color: var(--navy);
+    }
+
+    .callout {
+      background: #FBF3EE; border-left: 3px solid #B4502A; padding: 1.1rem 1.3rem; margin: 1rem 0;
+    }
+    .callout p { font-size: 0.86rem; color: var(--mid); margin-bottom: 0; }
+    .callout .tag { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #B4502A; display: block; margin-bottom: 0.5rem; }
+
+    .resource-box { background: var(--cream); border-left: 3px solid var(--sage); padding: 1.3rem 1.5rem; margin: 1rem 0 1.4rem; }
+    .resource-box h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.1rem; color: var(--navy); margin-bottom: 0.5rem; font-weight: 500; }
+    .resource-box p { font-size: 0.87rem; color: var(--mid); margin-bottom: 0.5rem; }
+    .resource-box p:last-child { margin-bottom: 0; }
+    .resource-box .meta { font-size: 0.83rem; font-weight: 500; color: var(--navy); }
+    .resource-box a { color: var(--navy); font-weight: 600; }
+
+    .guide-closing { background: var(--cream); padding: 2.2rem 3rem 2.8rem; border-top: 1px solid #E8E2D9; }
+    .guide-closing h3 { font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 1.2rem; color: var(--navy); margin-bottom: 0.7rem; }
+    .guide-closing p { font-size: 0.87rem; color: var(--mid); line-height: 1.8; max-width: 62ch; margin-bottom: 1rem; }
+    .guide-closing .contact { display: flex; flex-wrap: wrap; gap: 0.3rem 1.5rem; font-size: 0.83rem; font-weight: 500; color: var(--navy); margin-top: 0.6rem; }
+    .guide-closing .contact a { color: var(--navy); text-decoration: none; }
+    .guide-closing .contact a:hover { color: var(--sage); }
+    .guide-closing .cert { font-size: 0.7rem; color: var(--mid); margin-top: 0.9rem; font-style: italic; }
+
+    .footer-source { text-align: center; font-size: 0.7rem; color: var(--mid); padding: 1.2rem 2rem 0; }
+    .footer-source a { color: var(--mid); }
+
+    @media print {
+      nav, .toolbar, .footer-source { display: none; }
+      body { background: #fff; }
+      .guide-sheet { box-shadow: none; }
+      section.chapter { break-inside: avoid; }
+      @page { size: letter; margin: 0.5in; }
+    }
+    @media (max-width: 640px) {
+      nav { padding: 1rem 1.5rem; }
+      main { padding: 2rem 1rem 3rem; }
+      .content, .guide-closing, .guide-header { padding-left: 1.5rem; padding-right: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="../index.html" class="nav-logo"><img src="../logo.png" alt="Blueprint Home Care" /></a>
+  <a href="../resources.html" class="nav-back">&larr; Back to Resources</a>
+</nav>
+
+<main>
+  <div class="toolbar"><button class="print-btn" onclick="window.print()">Print / Save as PDF</button></div>
+
+  <div class="guide-sheet">
+    <div class="guide-header">
+      <p class="guide-eyebrow">Free Guide &middot; Blueprint Home Care</p>
+      <h1>Who to Call If Something Doesn't Feel Right</h1>
+      <p>New Jersey splits home care oversight across four different offices depending on what's wrong and where care happens. Here's which one actually handles your situation &mdash; including the one most people call first and shouldn't.</p>
+    </div>
+
+    <div class="content">
+      <p class="lede">If you're worried about how a caregiver is treating your family member, or whether a home care agency is doing something it shouldn't, the instinct is to search "who do I report home care to in NJ." The honest answer is: it depends which of four agencies is actually responsible, and they are not interchangeable. Getting it to the right one the first time means your concern gets looked at instead of bounced around.</p>
+
+      <div class="callout">
+        <span class="tag">If anyone is in immediate danger</span>
+        <p>Call 911, or your local police department, before doing anything else below. Everything in this guide is for a concern that isn't an emergency in progress.</p>
+      </div>
+
+      <section class="chapter">
+        <h2>The Office Most People Call First Usually Can't Help</h2>
+        <p>New Jersey's Office of the Long-Term Care Ombudsman investigates abuse, neglect, exploitation, and serious injury &mdash; but only for people living in a licensed long-term care <em>facility</em>: nursing homes, assisted living residences, adult family care homes, and Class C and D boarding homes. If your family member is receiving non-medical home care in their own house or apartment, this office's jurisdiction generally doesn't reach that situation, even though its name is the one that shows up first in most searches.</p>
+        <div class="resource-box">
+          <h3>NJ Office of the Long-Term Care Ombudsman</h3>
+          <p>For residents of a licensed facility only &mdash; nursing home, assisted living, adult family care, Class C/D boarding home.</p>
+          <p class="meta"><a href="tel:8775826995">1-877-582-6995</a> &middot; <a href="https://www.nj.gov/ooie/" target="_blank" rel="noopener">nj.gov/ooie</a></p>
+        </div>
+      </section>
+
+      <section class="chapter">
+        <h2>Suspected Abuse, Neglect, or Exploitation &mdash; In a Private Home</h2>
+        <p>When the person receiving care lives in the community &mdash; their own home, an apartment, a family member's house &mdash; the office that actually has jurisdiction over suspected abuse, neglect, or financial exploitation is county-level Adult Protective Services (APS), established under New Jersey's Adult Protective Services Act. Every county runs its own APS unit; you don't need to already know which one. You also don't need proof before you call: the state's own guidance for mandated reporters is to report a reasonable concern even without all the answers, and reports are confidential.</p>
+        <div class="resource-box">
+          <h3>Adult Protective Services (county level, statewide intake)</h3>
+          <p>Covers adults 18 and older living in the community who may be experiencing abuse, neglect, or exploitation &mdash; including by a hired caregiver.</p>
+          <p class="meta"><a href="tel:18558355277">1-855-TELL-APS (1-855-835-5277)</a> &middot; <a href="https://www.nj.gov/humanservices/doas/services/a-k/aps/" target="_blank" rel="noopener">nj.gov/humanservices/doas &mdash; APS, with a county-by-county directory</a></p>
+        </div>
+      </section>
+
+      <section class="chapter">
+        <h2>A Concern About the Agency Itself</h2>
+        <p>Home care agencies like Blueprint are registered with the state as Health Care Service Firms, and that registration is overseen by the New Jersey Division of Consumer Affairs, not by a health department. If your concern is about the agency's conduct &mdash; sending an aide who isn't actually certified, falsified paperwork or time records, or operating without current registration &mdash; this is the office that investigates it, and it's also where you can independently verify that any agency, including ours, is currently registered.</p>
+        <div class="resource-box">
+          <h3>NJ Division of Consumer Affairs</h3>
+          <p>Registers and investigates Health Care Service Firms; can confirm an agency's registration status and whether an aide's credentials check out.</p>
+          <p class="meta"><a href="tel:+18002425846">1-800-242-5846</a> &middot; <a href="https://www.njconsumeraffairs.gov/" target="_blank" rel="noopener">njconsumeraffairs.gov &mdash; File a Complaint</a></p>
+        </div>
+      </section>
+
+      <section class="chapter">
+        <h2>If a Skilled Home Health Agency Is Also Involved</h2>
+        <p>Non-medical home care and Medicare-certified skilled home health (nursing, physical therapy, and similar services ordered by a physician) are regulated separately, and a complaint about the latter goes to a different office again: the New Jersey Department of Health's Division of Health Facility Survey and Field Operations. This is also the office the Ombudsman itself redirects to when someone it can't help has since left a licensed facility.</p>
+        <div class="resource-box">
+          <h3>NJ Dept. of Health &mdash; Health Facility Survey and Field Operations</h3>
+          <p>Complaints involving a Medicare-certified home health agency or a licensed health care facility.</p>
+          <p class="meta"><a href="tel:+18007929770">1-800-792-9770</a></p>
+        </div>
+      </section>
+
+      <div class="quote-box">&ldquo;You don't have to diagnose which office is right before you call. Any of these four will tell you if your concern belongs with someone else &mdash; the point is to start, not to guess perfectly.&rdquo;</div>
+
+      <section class="chapter" style="margin-bottom:0;">
+        <h2>Before You Call: A Few Things Worth Knowing</h2>
+        <ul>
+          <li>Phone numbers and jurisdictions for state offices change. Before relying on any number above, confirm it on the agency's own site &mdash; we've linked each one.</li>
+          <li>Reporting a concern to the right office doesn't require you to also be right about what happened. These offices exist to look into a reasonable concern, not to referee it in advance.</li>
+          <li>None of this replaces calling your family member's own doctor for anything that sounds medical &mdash; a sudden change in condition, a new symptom, a medication question. These four offices handle care conduct and oversight, not clinical care.</li>
+          <li>If you're not sure your situation even needs one of these four and just want a second opinion on what you're seeing, New Jersey's Aging &amp; Disability Resource Connection (1-877-222-3737) is a reasonable place to talk it through and get pointed the right way.</li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="guide-closing">
+      <h3>Ask us anything about how we're overseen</h3>
+      <p>Blueprint is registered with the NJ Division of Consumer Affairs as a Health Care Service Firm, and we're glad to have you verify that yourself or ask us directly how our screening and supervision work &mdash; before you decide anything, and with no pressure attached.</p>
+      <div class="contact">
+        <a href="tel:+19733700964">(973) 370-0964</a>
+        <a href="mailto:hello@blueprinthomecarenj.com">hello@blueprinthomecarenj.com</a>
+      </div>
+      <p class="cert">Blueprint Home Care &middot; Registered NJ Health Care Service Firm HP0441400</p>
+    </div>
+  </div>
+
+  <p class="footer-source">Sources: NJ Office of the Long-Term Care Ombudsman, jurisdiction and contact information (nj.gov/ooie); NJ Adult Protective Services Act, N.J.S.A. 52:27D-406 et seq., and NJ Department of Human Services Division of Aging Services APS program materials (nj.gov/humanservices/doas); NJ Division of Consumer Affairs, Health Care Service Firm registration and complaint process (njconsumeraffairs.gov); NJ Department of Health, Division of Health Facility Survey and Field Operations. Checked December 2026. Educational only &mdash; not legal advice, and not an endorsement of any organization named. Confirm current phone numbers and jurisdiction directly with each office before relying on them.</p>
+</main>
+
+</body>
+</html>
