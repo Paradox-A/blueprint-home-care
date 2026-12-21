@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taking Leave From Work to Care for a Family Member: What NJ Law Allows | Blueprint Home Care</title>
+  <meta name="description" content="New Jersey's Family Leave Act, Family Leave Insurance, federal FMLA, and Earned Sick Leave Law explained for working caregivers &mdash; what changed in 2026 and how the four programs fit together." />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --navy:  #1B3550; --sage:  #7A9E8A; --cream: #F8F4EE; --tan:   #C4A678;
+      --dark:  #2C2C2C; --mid:   #5A5A5A; --white: #FFFFFF;
+    }
+    body { font-family: 'Montserrat', sans-serif; color: var(--dark); background: var(--cream); font-weight: 300; line-height: 1.75; }
+
+    nav { position: sticky; top: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 1.2rem 4rem; background: rgba(27, 53, 80, 0.97); backdrop-filter: blur(8px); }
+    nav a.nav-logo { display: flex; align-items: center; text-decoration: none; }
+    nav a.nav-logo img { height: 70px; width: auto; }
+    .nav-back { color: rgba(255,255,255,0.8); text-decoration: none; font-size: 0.72rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; }
+    .nav-back:hover { color: var(--tan); }
+
+    main { max-width: 780px; margin: 0 auto; padding: 3.5rem 2rem 5rem; }
+    .toolbar { display: flex; justify-content: flex-end; margin-bottom: 1.5rem; }
+    .print-btn { font-family: 'Montserrat', sans-serif; font-size: 0.72rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; background: var(--tan); color: var(--white); border: none; border-radius: 2px; padding: 0.8rem 1.6rem; cursor: pointer; }
+    .print-btn:hover { background: #b8966a; }
+
+    .guide-sheet { background: var(--white); border-radius: 2px; box-shadow: 0 12px 32px rgba(27,53,80,0.1); overflow: hidden; }
+    .guide-header { background: var(--navy); color: var(--white); padding: 3.2rem 3rem 2.8rem; text-align: center; }
+    .guide-eyebrow { font-size: 0.65rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--tan); font-weight: 500; margin-bottom: 1rem; }
+    .guide-header h1 { font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: clamp(1.8rem, 4vw, 2.5rem); line-height: 1.2; margin-bottom: 1rem; }
+    .guide-header p { color: rgba(255,255,255,0.65); font-size: 0.92rem; max-width: 48ch; margin: 0 auto; font-style: italic; line-height: 1.7; }
+
+    .content { padding: 2.6rem 3rem 1rem; }
+    .lede { font-size: 0.92rem; color: var(--mid); margin-bottom: 2.2rem; padding: 1.2rem 1.4rem; background: var(--cream); border-left: 3px solid var(--sage); }
+
+    section.chapter { margin-bottom: 2.4rem; }
+    section.chapter h2 { font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; font-weight: 500; color: var(--navy); margin-bottom: 1rem; padding-bottom: 0.5rem; border-bottom: 2px solid var(--tan); }
+    section.chapter h3 { font-size: 0.85rem; font-weight: 600; color: var(--sage); letter-spacing: 0.02em; margin: 1rem 0 0.4rem; }
+    section.chapter p { font-size: 0.9rem; color: var(--dark); margin-bottom: 0.8rem; }
+    section.chapter ul { margin: 0 0 0.9rem 1.3rem; }
+    section.chapter li { font-size: 0.88rem; color: var(--dark); margin-bottom: 0.5rem; }
+
+    .quote-box {
+      background: var(--cream); border-left: 3px solid var(--tan); padding: 1.2rem 1.4rem; margin: 1rem 0;
+      font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.05rem; color: var(--navy);
+    }
+
+    .callout {
+      background: #FBF3EE; border-left: 3px solid #B4502A; padding: 1.1rem 1.3rem; margin: 1rem 0;
+    }
+    .callout p { font-size: 0.86rem; color: var(--mid); margin-bottom: 0; }
+    .callout .tag { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #B4502A; display: block; margin-bottom: 0.5rem; }
+
+    .check-list { margin: 0 0 1.4rem; }
+    .check-item { display: flex; gap: 0.6rem; align-items: flex-start; font-size: 0.88rem; color: var(--dark); margin-bottom: 0.6rem; }
+    .check-item .box { width: 13px; height: 13px; border: 1.5px solid var(--navy); border-radius: 2px; flex-shrink: 0; margin-top: 2px; }
+    .check-item .num { font-family: 'Cormorant Garamond', serif; font-weight: 600; color: var(--navy); flex-shrink: 0; min-width: 1.4em; }
+
+    .resource-box { background: var(--cream); border-left: 3px solid var(--sage); padding: 1.3rem 1.5rem; margin: 1rem 0 1.4rem; }
+    .resource-box h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.1rem; color: var(--navy); margin-bottom: 0.5rem; font-weight: 500; }
+    .resource-box p { font-size: 0.87rem; color: var(--mid); margin-bottom: 0.5rem; }
+    .resource-box p:last-child { margin-bottom: 0; }
+    .resource-box .meta { font-size: 0.83rem; font-weight: 500; color: var(--navy); }
+    .resource-box a { color: var(--navy); font-weight: 600; }
+
+    .compare-table { width: 100%; border-collapse: collapse; margin: 1rem 0 1.4rem; font-size: 0.82rem; }
+    .compare-table th, .compare-table td { text-align: left; padding: 0.6rem 0.7rem; border-bottom: 1px solid #E8E2D9; vertical-align: top; }
+    .compare-table th { font-family: 'Cormorant Garamond', serif; font-size: 0.95rem; color: var(--navy); font-weight: 600; }
+    .compare-table td { color: var(--dark); }
+
+    .guide-closing { background: var(--cream); padding: 2.2rem 3rem 2.8rem; border-top: 1px solid #E8E2D9; }
+    .guide-closing h3 { font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 1.2rem; color: var(--navy); margin-bottom: 0.7rem; }
+    .guide-closing p { font-size: 0.87rem; color: var(--mid); line-height: 1.8; max-width: 62ch; margin-bottom: 1rem; }
+    .guide-closing .contact { display: flex; flex-wrap: wrap; gap: 0.3rem 1.5rem; font-size: 0.83rem; font-weight: 500; color: var(--navy); margin-top: 0.6rem; }
+    .guide-closing .contact a { color: var(--navy); text-decoration: none; }
+    .guide-closing .contact a:hover { color: var(--sage); }
+    .guide-closing .cert { font-size: 0.7rem; color: var(--mid); margin-top: 0.9rem; font-style: italic; }
+
+    .footer-source { text-align: center; font-size: 0.7rem; color: var(--mid); padding: 1.2rem 2rem 0; }
+
+    @media print {
+      nav, .toolbar, .footer-source { display: none; }
+      body { background: #fff; }
+      .guide-sheet { box-shadow: none; }
+      section.chapter { break-inside: avoid; }
+      @page { size: letter; margin: 0.5in; }
+    }
+    @media (max-width: 640px) {
+      nav { padding: 1rem 1.5rem; }
+      main { padding: 2rem 1rem 3rem; }
+      .content, .guide-closing, .guide-header { padding-left: 1.5rem; padding-right: 1.5rem; }
+      .compare-table { font-size: 0.76rem; }
+      .compare-table th, .compare-table td { padding: 0.5rem 0.4rem; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="../index.html" class="nav-logo"><img src="../logo.png" alt="Blueprint Home Care" /></a>
+  <a href="../resources.html" class="nav-back">&larr; Back to Resources</a>
+</nav>
+
+<main>
+  <div class="toolbar"><button class="print-btn" onclick="window.print()">Print / Save as PDF</button></div>
+
+  <div class="guide-sheet">
+    <div class="guide-header">
+      <p class="guide-eyebrow">Free Guide &middot; Blueprint Home Care</p>
+      <h1>Taking Leave From Work to Care for a Family Member: What New Jersey Law Allows</h1>
+      <p>Four separate protections &mdash; newly expanded in 2026 &mdash; that often apply to the same working caregiver at the same time, and are easy to mix up.</p>
+    </div>
+
+    <div class="content">
+      <p class="lede">If you're trying to arrange home care for a parent or spouse while holding down a job, New Jersey actually gives you several different legal tools &mdash; but they're not the same tool, and families often assume they only have one option (or none at all). Some protect your job without paying you. Some pay you without protecting your job. And New Jersey just lowered the bar on who qualifies, in a set of changes that are still phasing in through 2028.</p>
+
+      <div class="callout">
+        <span class="tag">Please read before you rely on this</span>
+        <p>This page is general education, not legal advice. Thresholds for who's covered are changing on a set schedule through 2028, dollar figures adjust every year, and your specific situation (how long you've worked there, how many people your employer has, what your company's own policy already offers) changes the answer. Confirm your own eligibility with your employer's HR department and, for the state programs, with New Jersey's Division of Temporary Disability &amp; Family Leave Insurance before you make a decision based on anything here.</p>
+      </div>
+
+      <section class="chapter">
+        <h2>Job Protection, a Paycheck, and Paid Sick Time Are Three Different Things</h2>
+        <p>It's easy to assume "family leave" is one program. It isn't. New Jersey and federal law each separately answer two different questions &mdash; <em>can my employer fire me for taking this time off</em>, and <em>will I get paid while I'm out</em> &mdash; and a fourth, smaller law covers short absences with no waiting period at all. A working caregiver often needs more than one of these at once:</p>
+        <table class="compare-table">
+          <tr><th>Program</th><th>What it actually does</th></tr>
+          <tr><td>NJ Family Leave Act (NJFLA)</td><td>Job protection (unpaid) for longer leave</td></tr>
+          <tr><td>NJ Family Leave Insurance (FLI)</td><td>A wage-replacement payment during that leave</td></tr>
+          <tr><td>Federal FMLA</td><td>A separate, narrower job protection (unpaid)</td></tr>
+          <tr><td>NJ Earned Sick Leave Law</td><td>Up to 40 paid hours/year, for shorter absences</td></tr>
+        </table>
+        <p>None of these require your employer to keep paying your full salary indefinitely, and none of them guarantee your specific job back on your specific team &mdash; they guarantee restoration to the same or an equivalent position. They're worth understanding separately before you ask your employer about any of them.</p>
+      </section>
+
+      <section class="chapter">
+        <h2>The NJ Family Leave Act (NJFLA): Job Protection, Newly Expanded for 2026</h2>
+        <p>NJFLA (N.J.S.A. 34:11B-1 et seq.) gives eligible employees up to 12 weeks of job-protected leave in a 24-month period to care for a family member with a serious health condition, or to bond with a new child. It does <em>not</em> cover your own health condition &mdash; that's handled by New Jersey's separate Temporary Disability Insurance program.</p>
+        <p>A 2026 amendment to the law (bill A3451/S2950, signed by the governor in January 2026) lowered both of the thresholds that used to keep many working caregivers out:</p>
+        <ul>
+          <li><strong>Employer size:</strong> as of July 17, 2026, NJFLA covers private employers with 15 or more employees (down from 30). That threshold is scheduled to keep dropping &mdash; to 10 employees on July 17, 2027, and to 5 employees on July 17, 2028. Public employers are covered regardless of size.</li>
+          <li><strong>Your own eligibility:</strong> as of the same date, you need to have worked for your employer at least 3 months and at least 250 hours in the preceding 12 months &mdash; down from the old 12-month, 1,000-hour requirement.</li>
+        </ul>
+        <p>Who counts as "family" is broader under NJFLA than most people assume: a spouse or civil union/domestic partner, a child, a parent or parent-in-law, a sibling, a grandparent or grandchild, any other relative by blood, and &mdash; since a 2019 amendment &mdash; one additional person per benefit year that you can show has a relationship "the equivalent of a family relationship," even without a blood or legal tie.</p>
+      </section>
+
+      <section class="chapter">
+        <h2>NJ Family Leave Insurance (FLI): Getting Paid While You're Out</h2>
+        <p>FLI is a separate program &mdash; a wage-replacement benefit funded through payroll contributions, not a job-protection law. Because it's funded that way rather than tied to employer size, most working New Jerseyans can qualify for the payment itself even if their employer is too small for NJFLA or FMLA job protection to apply.</p>
+        <p>To qualify financially in 2026, you generally need to have earned at least $310 a week for 20 weeks, or a combined $15,500 across your base year &mdash; and the maximum weekly benefit for 2026 is $1,119. Both figures are set by the state and adjust every year, so check the current numbers before you count on a specific dollar amount.</p>
+        <p>One nuance worth asking about directly: New Jersey's Division of Temporary Disability &amp; Family Leave Insurance notes that receiving TDI/FLI benefits can itself trigger a measure of job protection for leave that isn't already covered by NJFLA or FMLA, without the usual employer-size or tenure requirements attached. Employment attorneys are still working out exactly how far that protection reaches, so don't rely on it alone &mdash; ask the Division directly about your situation.</p>
+        <div class="resource-box">
+          <h3>NJ Division of Temporary Disability &amp; Family Leave Insurance</h3>
+          <p>File a caregiver claim online, or by paper Form FL-1 (mail to PO Box 387, Trenton, NJ 08625-0387, or fax to 609-984-4138). A medical provider for the person you're caring for has to complete part of the form. Once a complete application is received, expect roughly 2&ndash;6 weeks for a decision.</p>
+          <p class="meta"><a href="tel:6092927060">(609) 292-7060</a> &middot; <a href="https://myleavebenefits.nj.gov" target="_blank" rel="noopener">myleavebenefits.nj.gov/caregiver</a></p>
+        </div>
+      </section>
+
+      <section class="chapter">
+        <h2>Federal FMLA: An Older, Narrower Protection That Can Run Alongside NJFLA</h2>
+        <p>The federal Family and Medical Leave Act gives eligible employees up to 12 weeks of unpaid, job-protected leave per year to care for a spouse, child, or parent with a serious health condition &mdash; notably narrower than NJFLA, since it doesn't reach a parent-in-law, sibling, grandparent, or domestic partner.</p>
+        <p>FMLA eligibility wasn't changed by New Jersey's 2026 amendments and still requires: 12 months employed by your employer, at least 1,250 hours actually worked in the past 12 months, and a worksite with 50 or more employees within 75 miles.</p>
+        <p>If you qualify for both FMLA and NJFLA for the same reason, the leave generally runs concurrently rather than giving you 24 weeks total &mdash; ask your employer's HR department which law (or both) your leave is being counted under, and get it in writing.</p>
+      </section>
+
+      <section class="chapter">
+        <h2>NJ Earned Sick Leave: Up to 40 Paid Hours, No Waiting Period</h2>
+        <p>Separately from all of the above, New Jersey's Earned Sick Leave Law (N.J.S.A. 34:11D-1 et seq.) requires virtually every employer in the state, regardless of size, to provide full-time, part-time, and temporary employees up to 40 hours of paid sick leave a year &mdash; usable for your own illness or to care for a family member, including routine medical appointments. A narrow set of workers are exempt (some union construction workers, most per-diem health care workers, and public employees who already get full-pay sick leave under another law).</p>
+        <p>Employees accrue 1 hour for every 30 hours worked, or an employer can front-load the full 40 hours at the start of the year. Up to 40 unused hours carry over to the next year (employers can instead choose to pay out unused time). It's not a substitute for NJFLA or FMLA when you need a longer stretch away, but it covers the shorter absences &mdash; a hospital visit, an assessment with a home care agency, a first day settling in a new caregiver &mdash; without needing to qualify for anything else first.</p>
+      </section>
+
+      <section class="chapter">
+        <h2>How to Figure Out What Applies to You</h2>
+        <div class="check-list">
+          <div class="check-item"><span class="num">1.</span>Ask your employer's HR department, in writing, how many employees your company has in total and at your worksite &mdash; that number determines whether NJFLA and FMLA job protection apply to you at all.</div>
+          <div class="check-item"><span class="num">2.</span>Check your own hire date and hours actually worked in the past 12 months against each law's threshold above.</div>
+          <div class="check-item"><span class="num">3.</span>Ask whether your employer's own leave policy is more generous than the legal minimum &mdash; many are, and it may not require you to meet any of these thresholds at all.</div>
+          <div class="check-item"><span class="num">4.</span>If you expect to miss full weeks of pay, file an FLI claim as early as you can &mdash; the wage benefit doesn't start until you apply, and processing takes time.</div>
+          <div class="check-item"><span class="num">5.</span>Put your leave request in writing, note which law or policy you're requesting it under, and keep a copy for your own records.</div>
+        </div>
+      </section>
+
+      <div class="quote-box">&ldquo;Job protection, a paycheck, and a handful of paid sick days are three different promises under New Jersey law &mdash; a working caregiver usually needs more than one of them, not just whichever one comes to mind first.&rdquo;</div>
+    </div>
+
+    <div class="guide-closing">
+      <h3>Also ask</h3>
+      <p>Your employer's HR department about your company's own leave policy, and New Jersey's Division of Temporary Disability &amp; Family Leave Insurance about how these programs apply to your specific situation &mdash; thresholds are still phasing in through 2028 and figures change yearly. If part of what's driving the leave question is simply not having steady coverage at home, we're glad to talk through whether scheduled private-pay care could close that gap, with no pressure attached.</p>
+      <div class="contact">
+        <a href="tel:+19733700964">(973) 370-0964</a>
+        <a href="mailto:hello@blueprinthomecarenj.com">hello@blueprinthomecarenj.com</a>
+      </div>
+      <p class="cert">Blueprint Home Care &middot; Registered NJ Health Care Service Firm HP0441400</p>
+    </div>
+  </div>
+
+  <p class="footer-source">Sources: New Jersey Family Leave Act, N.J.S.A. 34:11B-1 et seq., as amended by A3451/S2950 (signed Jan. 2026, effective July 17, 2026, with employer-size thresholds phasing to 10 employees in 2027 and 5 in 2028); NJ Department of Labor and Workforce Development, Division of Temporary Disability &amp; Family Leave Insurance (myleavebenefits.nj.gov) for Family Leave Insurance eligibility, benefit figures, and claim filing; U.S. Department of Labor, Wage and Hour Division, FMLA Fact Sheet #28 (dol.gov) for federal FMLA eligibility; New Jersey Earned Sick Leave Law, N.J.S.A. 34:11D-1 et seq. (P.L. 2018, c. 10), and NJ Department of Labor guidance (nj.gov/labor/myworkrights). Dollar figures and phase-in dates reflect 2026 program guidance &mdash; confirm current thresholds with your employer's HR department or the Division of Temporary Disability &amp; Family Leave Insurance before relying on them. Educational only &mdash; not legal advice, and not a guarantee of eligibility for any program.</p>
+</main>
+
+</body>
+</html>
